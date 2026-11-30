@@ -79,14 +79,6 @@ class JunhyunSim:
 - 2026 한국인터넷정보학회 춘계학술발표대회, 어텐션 기반 이중 모달리티 융합 (제1저자, **우수논문상**)
 - **심준현**, 이병대. (2025). 심장 CT에서 대동맥판막 석회화의 자동 정량화를 위한 2단계 딥러닝 분할 프레임워크. 한국정보과학회 학술발표논문집, 654–656.
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PacaSim&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0F172A&title_color=60A5FA&icon_color=2563EB&text_color=CBD5E1" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PacaSim&layout=compact&hide_border=true&theme=tokyonight&bg_color=0F172A&title_color=60A5FA&text_color=CBD5E1" />
-</p>
 
 <!-- Footer -->
 <p align="center">

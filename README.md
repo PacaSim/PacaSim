@@ -38,63 +38,6 @@ class JunhyunSim:
 
 ### 🔬 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🩺 VSC-Prompt
-<sub>석사학위논문 · 2025–2026 · 단독 연구</sub>
-
-사전학습 CLIP은 고정하고, B-mode 구조 조건과 임상 기준 설명문으로 **조건부 프롬프트**를 만들어 Strain 영상 인코더에 주입하는 유방 탄성초음파 분류 모델
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![CLIP](https://img.shields.io/badge/CLIP-412991?style=flat-square) ![PEFT](https://img.shields.io/badge/PEFT-2563EB?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🧠 이중 모달리티 융합 · 🥇 우수논문상
-<sub>산학 공동연구 · 2025–2026 · 제1저자</sub>
-
-B-mode와 Strain을 Cross-Attention으로 서로 비교하고, 동적 게이팅으로 두 영상의 비중을 조절
-
-- 단일 모달리티 대비 F1 **71.2% → 76.3%**
-- (주)헬스허브 · 고려대 안암병원 공동연구
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Attention](https://img.shields.io/badge/Cross--Attention-334155?style=flat-square) ![Grad-CAM](https://img.shields.io/badge/Grad--CAM-64748B?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🧬 돌연변이 길들이기 · 🏅 경진대회 우수상
-<sub>2026.05–09 · 2인 팀 리드</sub>
-
-음성으로 단백질 구조를 불러오는 LLM 기반 MR 과학 교육 플랫폼. 서버·LLM 연동은 직접 구현했고, 클라이언트는 팀원이 맡았습니다.
-
-- Whisper → LLM(Solar)이 정해진 JSON 명령으로 변환 → 프록시 서버가 RCSB 구조 조회·검증
-- AutoDock Vina 도킹 실험 서버 구현
-- 3종 JSON 설정만으로 새 시나리오 추가
-
-[![Repo](https://img.shields.io/badge/leecursion%2FTaming--Mutants-181717?style=flat-square&logo=github)](https://github.com/leecursion/Taming-Mutants) ![Cloudflare](https://img.shields.io/badge/Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🛡️ AI 유해 필터링 모임앱
-<sub>전공동아리 · 2024.05–12 · 3인</sub>
-
-모임을 만드는 순간 유해 여부를 판정해 공개 목록에서 제외. 모델 학습, FastAPI 필터링 서버, 앱 서버 연동을 맡았습니다.
-
-- KoELECTRA(텍스트) · YOLOv5(이미지) 직접 학습
-- 판정 결과를 모아 재학습하는 흐름 포함
-- 2024 SW 기술대상 서류 통과
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![KoELECTRA](https://img.shields.io/badge/KoELECTRA-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![YOLOv5](https://img.shields.io/badge/YOLOv5-00FFFF?style=flat-square)
-
-</td>
-</tr>
-</table>
 
 <details>
 <summary><b>📂 More Experience</b></summary>

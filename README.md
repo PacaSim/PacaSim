@@ -7,7 +7,7 @@
   <a href="mailto:junhyun919@gmail.com"><img src="https://img.shields.io/badge/Email-junhyun919%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/M.S.-Kyonggi%20Univ.%20CS%20(2027.02)-2563EB?style=flat-square" />
   <!-- TODO: 포트폴리오 페이지를 만든 뒤 href="#"을 실제 주소로 바꾸세요 -->
-  <a href="https://pacasim.github.io"><img src="https://img.shields.io/badge/Portfolio-View-334155?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://pacasim.github.io"><img src="https://img.shields.io/badge/Portfolio-View-334155?style=flat-square&logo=githubpages&logoColor=white" /></a>
 </p>
 
 ---
